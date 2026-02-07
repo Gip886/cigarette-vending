@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>香烟选购终端</title>
+    <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 顶部导航 -->
+        <header class="header">
+            <div class="logo">
+                <h1>香烟选购</h1>
+            </div>
+            <div class="cart-info">
+                <span class="cart-count">购物车: <span id="cartCount">0</span></span>
+            </div>
+        </header>
+
+        <!-- 分类导航 -->
+        <nav class="category-nav">
+            <div class="category-tabs">
+                <button class="tab active" data-category="all">全部</button>
+                <button class="tab" data-category="premium">高档烟</button>
+                <button class="tab" data-category="medium">中档烟</button>
+                <button class="tab" data-category="low">低档烟</button>
+                <button class="tab" data-category="imported">进口烟</button>
+            </div>
+        </nav>
+
+        <!-- 商品展示区 -->
+        <main class="main-content">
+            <div class="product-grid" id="productGrid">
+                <!-- 商品卡片将通过JS动态生成 -->
+            </div>
+        </main>
+
+        <!-- 购物车侧边栏 -->
+        <aside class="cart-sidebar" id="cartSidebar">
+            <div class="cart-header">
+                <h3>购物车</h3>
+                <button class="close-cart" id="closeCart">×</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- 购物车项目将通过JS动态生成 -->
+            </div>
+            <div class="cart-footer">
+                <div class="total">
+                    <span>总计: ¥<span id="totalPrice">0.00</span></span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">去结算</button>
+            </div>
+        </aside>
+
+        <!-- 支付模态框 -->
+        <div class="modal" id="paymentModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>选择支付方式</h3>
+                    <button class="close-modal" id="closePayment">×</button>
+                </div>
+                <div class="payment-methods">
+                    <button class="payment-btn" id="wechatPay">
+                        <img src="assets/wechat-pay.png" alt="微信支付">
+                        <span>微信支付</span>
+                    </button>
+                    <button class="payment-btn" id="alipay">
+                        <img src="assets/alipay.png" alt="支付宝">
+                        <span>支付宝</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 浮动购物车按钮 -->
+        <button class="floating-cart" id="floatingCart">
+            <span class="cart-badge" id="cartBadge">0</span>
+            🛒
+        </button>
+
+        <!-- 加载脚本 -->
+        <script src="src/api/products.js"></script>
+        <script src="src/api/payment.js"></script>
+        <script src="src/utils/cart.js"></script>
+        <script src="src/components/ProductCard.js"></script>
+        <script src="src/components/CartItem.js"></script>
+        <script src="src/pages/Main.js"></script>
+        <script src="src/app.js"></script>
+    </div>
+</body>
+</html>

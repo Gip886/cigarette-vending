@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理后台 - 香烟自动售卖机</title>
+    <link rel="stylesheet" href="src/styles/admin.css">
+</head>
+<body>
+    <div id="adminApp">
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>管理后台</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#dashboard" class="nav-item active" data-page="dashboard">
+                    <span>📊</span> 数据看板
+                </a>
+                <a href="#products" class="nav-item" data-page="products">
+                    <span>📦</span> 商品管理
+                </a>
+                <a href="#orders" class="nav-item" data-page="orders">
+                    <span>📋</span> 订单管理
+                </a>
+                <a href="#analytics" class="nav-item" data-page="analytics">
+                    <span>📈</span> 数据分析
+                </a>
+                <a href="#settings" class="nav-item" data-page="settings">
+                    <span>⚙️</span> 系统设置
+                </a>
+            </nav>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 顶部栏 -->
+            <header class="top-bar">
+                <div class="page-title" id="pageTitle">数据看板</div>
+                <div class="user-info">
+                    <span>管理员</span>
+                    <button class="btn-back" onclick="window.location.href='/'">返回前台</button>
+                </div>
+            </header>
+
+            <!-- 页面内容 -->
+            <div id="pageContent">
+                <!-- 这里动态加载不同页面的内容 -->
+            </div>
+        </main>
+    </div>
+
+    <!-- 加载脚本 -->
+    <script src="src/api/products.js"></script>
+    <script src="src/api/admin.js"></script>
+    <script src="src/pages/Dashboard.js"></script>
+    <script src="src/pages/Products.js"></script>
+    <script src="src/pages/Orders.js"></script>
+    <script src="src/pages/Analytics.js"></script>
+    <script src="src/pages/Settings.js"></script>
+    <script src="src/admin-app.js"></script>
+</body>
+</html>

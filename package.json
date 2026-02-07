@@ -1,0 +1,25 @@
+{
+    "name": "cigarette-vending",
+    "version": "1.0.0",
+    "description": "香烟自动售卖机系统",
+    "main": "backend/src/app.js",
+    "scripts": {
+        "start": "cd backend && npm start",
+        "dev": "cd backend && npm run dev",
+        "install-deps": "cd backend && npm install",
+        "deploy": "./deploy.sh",
+        "test": "cd backend && npm test"
+    },
+    "keywords": [
+        "vending",
+        "cigarette",
+        "iot",
+        "nodejs",
+        "arduino"
+    ],
+    "author": "",
+    "license": "MIT",
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}
